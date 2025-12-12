@@ -1,0 +1,41 @@
+# Examples
+
+<div class="grid cards" markdown>
+
+- [Voice AI Analytics with Faster-Whisper and embed_text](voice-ai-analytics.md)
+
+    Transcribe audio files into segments with timestamps and embed content.
+
+- [MinHash Deduplication on Common Crawl](minhash-dedupe.md)
+
+    Clean web text at scale with MinHash, LSH Banding, and Connected Components.
+
+- [Getting Started with Common Crawl](common-crawl-daft-tutorial.md)
+
+    Daft provides a simple, performant, and responsible way to access Common Crawl data.
+
+- [Audio Transcription with Whisper](audio-transcription.md)
+
+    Effortlessly transcribe audio to text at scale.
+
+- [Build a 100% GPU Utilization Text Embedding Pipeline featuring spaCy and Turbopuffer](text-embeddings.md)
+
+    Generate and store millions of text embeddings in vector databases using distributed GPU processing and state-of-the-art models.
+
+- [Generate Images with Stable Diffusion](image-generation.md)
+
+    Open Source image generation model on your own GPUs using Daft UDFs.
+
+- [Window Functions: The Great Chocolate Race](window-functions.md)
+
+    Explore how window functions can reduce complex joins and groupby's to just a few simple operations.
+
+- [Running LLMs on the Red Pajamas Dataset](llms-red-pajamas.md)
+
+    Perform similarity search on Stack Exchange questions using language models and embeddings.
+
+</div>
+
+
+!!! tip "More Examples"
+    For more examples, check out our new [daft-examples](https://github.com/Eventual-Inc/daft-examples) repository!
